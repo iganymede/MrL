@@ -1,0 +1,10 @@
+#!name=SideStore Loopback
+#!desc=使用 Surge IP Rewrite 替代 LocalDevVPN
+#!category=工具
+
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
